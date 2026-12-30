@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="hero-banner.png" width="100%" alt="Indian News Sentiment Atlas">
+<img src="hero.png" width="100%" alt="Indian News Sentiment Atlas">
 
 # INDIAN NEWS SENTIMENT ATLAS
 
