@@ -501,7 +501,7 @@ The notebook includes several analytical visualisations.
 
 ### Overall sentiment distribution
 
-![Overall Sentiment Distribution](overall-sentiment-distributions.png)
+![Overall Sentiment Distribution](overall-sentiment-distribution.png)
 
 ### Yearly sentiment trends
 
