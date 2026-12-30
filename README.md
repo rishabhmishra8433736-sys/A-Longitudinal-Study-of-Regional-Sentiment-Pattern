@@ -479,11 +479,11 @@ This makes it possible to compare changes in sentiment proportions across years.
 
 ### Negative sentiment heatmap
 
-![State-Wise Negative Sentiment](state-negative-heatmap.png)
+![State-Wise Negative Sentiment](state-wise-negative-heatmap.png)
 
 ### Positive sentiment heatmap
 
-![State-Wise Positive Sentiment](state-positive-heatmap.png)
+![State-Wise Positive Sentiment](state-wise-positive-heatmap.png)
 
 ### Important interpretation
 
@@ -501,7 +501,7 @@ The notebook includes several analytical visualisations.
 
 ### Overall sentiment distribution
 
-![Overall Sentiment Distribution](overall-sentiment.png)
+![Overall Sentiment Distribution](overall-sentiment-distributions.png)
 
 ### Yearly sentiment trends
 
@@ -509,15 +509,15 @@ The notebook includes several analytical visualisations.
 
 ### Negative news themes
 
-![Negative News Themes](negative-themes.png)
+![Negative News Themes](negative-themes-yearly-trends.png)
 
 ### Category-wise sentiment
 
-![Category Sentiment Dashboard](category-sentiment.png)
+![Category Sentiment Dashboard](category-wise-sentiment.png)
 
 ### State-wise sentiment comparison
 
-![State-Wise Sentiment Comparison](state-sentiment-comparison.png)
+![State-Wise Sentiment Comparison](state-wise-sentiment-comparison.png)
 
 Export the corresponding original notebook figures into `assets/figures/` using the filenames above. These image paths are documentation placeholders until the files are added.
 
