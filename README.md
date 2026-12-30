@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/hero-banner.png" width="100%" alt="Indian News Sentiment Atlas">
+<img src="hero-banner.png" width="100%" alt="Indian News Sentiment Atlas">
 
 # INDIAN NEWS SENTIMENT ATLAS
 
@@ -479,11 +479,11 @@ This makes it possible to compare changes in sentiment proportions across years.
 
 ### Negative sentiment heatmap
 
-![State-Wise Negative Sentiment](assets/figures/state-negative-heatmap.png)
+![State-Wise Negative Sentiment](state-negative-heatmap.png)
 
 ### Positive sentiment heatmap
 
-![State-Wise Positive Sentiment](assets/figures/state-positive-heatmap.png)
+![State-Wise Positive Sentiment](state-positive-heatmap.png)
 
 ### Important interpretation
 
@@ -501,23 +501,23 @@ The notebook includes several analytical visualisations.
 
 ### Overall sentiment distribution
 
-![Overall Sentiment Distribution](assets/figures/overall-sentiment.png)
+![Overall Sentiment Distribution](overall-sentiment.png)
 
 ### Yearly sentiment trends
 
-![Yearly Sentiment Trends](assets/figures/yearly-sentiment-trends.png)
+![Yearly Sentiment Trends](yearly-sentiment-trends.png)
 
 ### Negative news themes
 
-![Negative News Themes](assets/figures/negative-themes.png)
+![Negative News Themes](negative-themes.png)
 
 ### Category-wise sentiment
 
-![Category Sentiment Dashboard](assets/figures/category-sentiment.png)
+![Category Sentiment Dashboard](category-sentiment.png)
 
 ### State-wise sentiment comparison
 
-![State-Wise Sentiment Comparison](assets/figures/state-sentiment-comparison.png)
+![State-Wise Sentiment Comparison](state-sentiment-comparison.png)
 
 Export the corresponding original notebook figures into `assets/figures/` using the filenames above. These image paths are documentation placeholders until the files are added.
 
